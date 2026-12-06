@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/inang-sel/mandelbrot-one-liner/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
 [![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/inang-sel/mandelbrot-one-liner/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
 
-A single line of Python that draws the Mandelbrot set as ASCII art in your terminal.
+One line of Python that renders the Mandelbrot set as ASCII art — no dependencies, just run it and watch the fractal appear.
 
 ## Run it
 
