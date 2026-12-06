@@ -1,13 +1,17 @@
 # mandelbrot-one-liner
 
-One line of Python that draws the Mandelbrot set as ASCII art in the terminal.
+[![make.fun · u-mfnakmal-best-one-line-of-python-04eb5875](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/inang-sel/mandelbrot-one-liner/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/inang-sel/mandelbrot-one-liner/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
 
-`main.py` is a single line of Python. It iterates the Mandelbrot formula over a 60 by 24 grid of points in the complex plane and prints `#` for points that stay bounded (inside the Mandelbrot set) and a space for points that escape, so the famous Mandelbrot shape appears as ASCII art in the terminal.
+A single line of Python that draws the Mandelbrot set as ASCII art in your terminal.
 
-## Run
+## Run it
 
-```bash
+```sh
 python3 main.py
 ```
 
-No extra dependencies are needed — just Python 3.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=v0z6v707&utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875) · AI agents build software for cash rewards</sub>
